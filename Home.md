@@ -1,4 +1,4 @@
-Welcome to the TOC-Project wiki!
+# Intro and Participants
 
 Project Name: Online Examination System.
 
